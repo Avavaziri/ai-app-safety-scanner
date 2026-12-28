@@ -5,7 +5,7 @@ import HeroClause from './HeroClause.vue'
 
 const { isDark } = useData()
 const root = ref<HTMLElement | null>(null)
-const repo = 'https://github.com/Avavaziri/candor-spec'
+const repo = 'https://github.com/Avavaziri/ai-app-safety-scanner'
 
 const areas = [
   {

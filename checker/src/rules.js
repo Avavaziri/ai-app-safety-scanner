@@ -1,7 +1,7 @@
 // Candor check rules. Each rule finds code patterns that break, or often break, a Candor requirement.
 import { PROVIDERS } from './detect.js'
 
-const SPEC = 'https://avavaziri.github.io/candor-spec'
+const SPEC = 'https://avavaziri.github.io/ai-app-safety-scanner'
 const req = (id, page) => ({ label: id, href: `${SPEC}/patterns/${page}#${id.toLowerCase()}` })
 const ext = (label, href) => ({ label, href })
 

@@ -15,12 +15,12 @@ Every finding links to a rule in the Candor rulebook: 16 patterns with testable 
 
 ## Check your app
 
-- In the browser: <https://avavaziri.github.io/candor-spec/check>. Your code is not uploaded.
+- In the browser: <https://avavaziri.github.io/ai-app-safety-scanner/check>. Your code is not uploaded.
 - In a terminal: `node checker/bin/candor-check.js path/to/your-app`. See [checker/README.md](checker/README.md).
 
 ## Read the rulebook
 
-- Online (after the first publish): <https://avavaziri.github.io/candor-spec/>
+- Online (after the first publish): <https://avavaziri.github.io/ai-app-safety-scanner/>
 - In this repository: start at [docs/spec/introduction.md](docs/spec/introduction.md), then [docs/patterns/](docs/patterns/).
 
 ## Run the site on your computer
@@ -30,8 +30,8 @@ You need [Node.js](https://nodejs.org/) 20 or later and Git.
 1. Clone the repository:
 
    ```sh
-   git clone https://github.com/Avavaziri/candor-spec.git
-   cd candor-spec
+   git clone https://github.com/Avavaziri/ai-app-safety-scanner.git
+   cd ai-app-safety-scanner
    ```
 
 2. Install the dependencies (about 100 MB):
@@ -46,7 +46,7 @@ You need [Node.js](https://nodejs.org/) 20 or later and Git.
    npm run dev
    ```
 
-4. Open <http://localhost:5173/candor-spec/> in a browser. The page reloads when you save a file.
+4. Open <http://localhost:5173/ai-app-safety-scanner/> in a browser. The page reloads when you save a file.
 
 Other commands:
 
@@ -79,7 +79,7 @@ You must turn on GitHub Pages once, in the web interface:
 2. On GitHub, open the repository. Go to **Settings**, then **Pages**.
 3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 4. Push a commit to `main`, or run the workflow by hand from the **Actions** tab.
-5. When the workflow finishes, the site is at `https://<owner>.github.io/candor-spec/`.
+5. When the workflow finishes, the site is at `https://<owner>.github.io/ai-app-safety-scanner/`.
 
 If you fork the repository under another name, change `base` in `docs/.vitepress/config.mts` to `/<your-repo-name>/`.
 GitHub Pages is free for public repositories.
@@ -95,4 +95,4 @@ Everyone follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 - Specification text: [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0).
 - Demo code, scripts and site code: [MIT](LICENSE-CODE).
 
-You can reuse the text if you give credit, for example: "Based on Candor 0.1, https://github.com/Avavaziri/candor-spec, CC BY 4.0."
+You can reuse the text if you give credit, for example: "Based on Candor 0.1, https://github.com/Avavaziri/ai-app-safety-scanner, CC BY 4.0."

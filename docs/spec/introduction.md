@@ -31,8 +31,8 @@ The maturity levels are:
 | Candidate | Feature-complete for a version. Implementers test it. Only fixes go in. |
 | Stable | Released and versioned. Changes need a new version number. |
 
-Send feedback as a [GitHub issue](https://github.com/Avavaziri/candor-spec/issues).
-The [governance document](https://github.com/Avavaziri/candor-spec/blob/main/GOVERNANCE.md) says how decisions are made.
+Send feedback as a [GitHub issue](https://github.com/Avavaziri/ai-app-safety-scanner/issues).
+The [governance document](https://github.com/Avavaziri/ai-app-safety-scanner/blob/main/GOVERNANCE.md) says how decisions are made.
 
 ## Scope
 

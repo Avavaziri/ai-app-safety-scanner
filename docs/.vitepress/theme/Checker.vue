@@ -135,8 +135,8 @@ function reset() {
   status.value = ''
 }
 
-const isCandor = (href: string) => href.includes('/candor-spec/')
-const localHref = (href: string) => (isCandor(href) ? withBase(href.split('/candor-spec')[1]) : href)
+const isCandor = (href: string) => href.includes('/ai-app-safety-scanner/')
+const localHref = (href: string) => (isCandor(href) ? withBase(href.split('/ai-app-safety-scanner')[1]) : href)
 </script>
 
 <template>

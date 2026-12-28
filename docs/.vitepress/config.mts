@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 import container from 'markdown-it-container'
 import { bcp14 } from './bcp14'
 
-const repo = 'https://github.com/Avavaziri/candor-spec'
+const repo = 'https://github.com/Avavaziri/ai-app-safety-scanner'
 
 const areas = [
   {
@@ -51,7 +51,7 @@ export default defineConfig({
   lang: 'en-GB',
   title: 'Candor',
   description: 'Candor checks your AI app for hidden-instruction, data and source problems, and tells you how to fix them.',
-  base: '/candor-spec/',
+  base: '/ai-app-safety-scanner/',
   cleanUrls: true,
   lastUpdated: true,
   head: [

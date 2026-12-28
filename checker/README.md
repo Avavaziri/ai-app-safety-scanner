@@ -1,12 +1,12 @@
 # Candor check
 
-Candor check scans the code of an AI web app. It finds common problems that break the [Candor](https://avavaziri.github.io/candor-spec/) patterns, and it says how to fix each one.
+Candor check scans the code of an AI web app. It finds common problems that break the [Candor](https://avavaziri.github.io/ai-app-safety-scanner/) patterns, and it says how to fix each one.
 
 It is meant for apps built quickly, often with AI coding tools: Lovable, Bolt, v0, Cursor, Claude Code and similar.
 
 ## Use it in the browser
 
-Open <https://avavaziri.github.io/candor-spec/check> and drop in your project folder.
+Open <https://avavaziri.github.io/ai-app-safety-scanner/check> and drop in your project folder.
 The scan runs in your browser. Your code is not uploaded.
 
 ## Use it in a terminal
@@ -14,8 +14,8 @@ The scan runs in your browser. Your code is not uploaded.
 You need Node.js 18 or later.
 
 ```sh
-git clone https://github.com/Avavaziri/candor-spec.git
-node candor-spec/checker/bin/candor-check.js path/to/your-app
+git clone https://github.com/Avavaziri/ai-app-safety-scanner.git
+node ai-app-safety-scanner/checker/bin/candor-check.js path/to/your-app
 ```
 
 | Option | What it does |

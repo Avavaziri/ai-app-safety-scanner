@@ -30,10 +30,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Avavaziri/candor-spec.git",
+    "url": "https://github.com/Avavaziri/ai-app-safety-scanner.git",
     "directory": "checker"
   },
-  "homepage": "https://avavaziri.github.io/candor-spec/check",
+  "homepage": "https://avavaziri.github.io/ai-app-safety-scanner/check",
   "scripts": {
     "test": "node --test \"test/*.test.js\""
   }
